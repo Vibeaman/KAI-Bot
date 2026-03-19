@@ -1,0 +1,67 @@
+{
+  "date": "2026-03-14",
+  "signals": [
+    {
+      "symbol": "UNIUSDT",
+      "direction": "LONG",
+      "entry": 3.925,
+      "tp": 3.937857,
+      "sl": 3.918571,
+      "score": 6,
+      "rsi": 44.42,
+      "setup": "Support Bounce",
+      "vol_spike": false,
+      "status": "WIN"
+    },
+    {
+      "symbol": "FILUSDT",
+      "direction": "SHORT",
+      "entry": 0.8685,
+      "tp": 0.865457,
+      "sl": 0.870021,
+      "score": 6,
+      "rsi": 55.57,
+      "setup": "Support Bounce",
+      "vol_spike": false,
+      "status": "LOSS"
+    },
+    {
+      "symbol": "APTUSDT",
+      "direction": "SHORT",
+      "entry": 0.9139,
+      "tp": 0.910214,
+      "sl": 0.915743,
+      "score": 6,
+      "rsi": 60.72,
+      "setup": "Range Breakout",
+      "vol_spike": false,
+      "status": "LOSS"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "direction": "SHORT",
+      "entry": 8.25,
+      "tp": 8.212857,
+      "sl": 8.268571,
+      "score": 6,
+      "rsi": 62.03,
+      "setup": "Support Bounce",
+      "vol_spike": false,
+      "status": "OPEN"
+    },
+    {
+      "symbol": "TRXUSDT",
+      "direction": "LONG",
+      "entry": 0.2986,
+      "tp": 0.299143,
+      "sl": 0.298329,
+      "score": 7,
+      "rsi": 73.28,
+      "setup": "Support Bounce",
+      "vol_spike": true,
+      "status": "OPEN"
+    }
+  ],
+  "wins": 1,
+  "losses": 2
+}

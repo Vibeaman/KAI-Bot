@@ -1,0 +1,19 @@
+symbol,direction,setup,score,entry,outcome,candles_held
+BTCUSDT,LONG,Support Bounce,6,70419.71,WIN,26
+BTCUSDT,LONG,Support Bounce,6,70175.2,WIN,14
+BTCUSDT,LONG,Support Bounce,6,71210.54,OPEN,100
+SOLUSDT,LONG,Support Bounce,6,86.44,WIN,31
+SOLUSDT,LONG,Support Bounce,7,86.57,WIN,8
+BNBUSDT,LONG,Support Bounce,6,645.85,WIN,28
+BNBUSDT,LONG,Support Bounce,6,657.68,OPEN,100
+XRPUSDT,LONG,Support Bounce,6,1.3552,WIN,26
+XRPUSDT,LONG,Support Bounce,6,1.3896,WIN,26
+XRPUSDT,LONG,Support Bounce,6,1.3846,WIN,13
+ADAUSDT,LONG,Support Bounce,6,0.2631,WIN,12
+LINKUSDT,LONG,Support Bounce,6,8.999,WIN,32
+LINKUSDT,LONG,Support Bounce,6,9.015,WIN,10
+AVAXUSDT,LONG,Support Bounce,6,8.961,LOSS,2
+AVAXUSDT,LONG,Support Bounce,6,9.605,WIN,6
+LTCUSDT,LONG,Support Bounce,6,54.11,WIN,47
+LTCUSDT,LONG,Support Bounce,6,54.28,WIN,28
+LTCUSDT,LONG,Support Bounce,6,54.3,WIN,17
